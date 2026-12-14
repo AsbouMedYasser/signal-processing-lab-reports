@@ -1,4 +1,4 @@
-# signal-processing-lab-reports
+# Signal-processing-lab-reports
 Lab reports on spectral analysis, sampling and low-pass filtering with LabVIEW
 
 # Descreption
